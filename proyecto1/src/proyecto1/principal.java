@@ -7,7 +7,7 @@ public class principal {
 		System.out.println("Estamos haciendo control de versiones con git");
 		System.out.println("Estamos haciendo el segundo control de versiones con git");
 		System.out.println("Estamos haciendo el segundo control de versiones con git");
-		System.out.println("hola");
+		
 	}
 
 }
